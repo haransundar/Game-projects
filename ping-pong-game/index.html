@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ping Pong Game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="game-container">
+        <div class="game-header">
+            <h1>Ping Pong Game</h1>
+            <div class="game-mode-selector">
+                <button id="singlePlayerBtn" class="mode-btn active">Single Player</button>
+                <button id="twoPlayerBtn" class="mode-btn">Two Players</button>
+            </div>
+        </div>
+        
+        <div class="score-board">
+            <div class="score">
+                <span class="player-label">Player 1</span>
+                <span id="player1Score" class="score-value">0</span>
+            </div>
+            <div class="score">
+                <span class="player-label" id="player2Label">Computer</span>
+                <span id="player2Score" class="score-value">0</span>
+            </div>
+        </div>
+        
+        <div class="game-area">
+            <canvas id="gameCanvas" width="800" height="400"></canvas>
+            <div class="center-line"></div>
+        </div>
+        
+        <div class="controls">
+            <div class="control-section">
+                <h3>Player 1 Controls</h3>
+                <p>W - Move Up</p>
+                <p>S - Move Down</p>
+            </div>
+            <div class="control-section" id="player2Controls">
+                <h3>Computer</h3>
+                <p>AI Controlled</p>
+            </div>
+        </div>
+        
+        <div class="game-controls">
+            <button id="startBtn" class="control-btn">Start Game</button>
+            <button id="pauseBtn" class="control-btn" disabled>Pause</button>
+            <button id="resetBtn" class="control-btn">Reset</button>
+        </div>
+        
+        <div id="gameOverModal" class="modal hidden">
+            <div class="modal-content">
+                <h2 id="winnerText">Game Over!</h2>
+                <p>Final Score: <span id="finalScore"></span></p>
+                <button id="playAgainBtn" class="control-btn">Play Again</button>
+            </div>
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
